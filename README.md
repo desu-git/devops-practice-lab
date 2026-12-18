@@ -1,1 +1,1 @@
-# devops-practice-lab
+# DevOps Practice Lab - Version A
